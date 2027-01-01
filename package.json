@@ -9,7 +9,7 @@
         "lint": "eslint"
     },
     "dependencies": {
-        "@sentry/nextjs": "^10.75.2",
+        "@sentry/nextjs": "^11.30.0",
         "@sentry/react": "^10.65.0",
         "dotenv": "^17.4.2",
         "next": "^16.5.3",
