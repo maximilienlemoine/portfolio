@@ -12,7 +12,7 @@
         "@sentry/nextjs": "^10.65.0",
         "@sentry/react": "^10.65.0",
         "dotenv": "^17.4.2",
-        "next": "^16.2.10",
+        "next": "^16.5.3",
         "react": "^19.2.7",
         "react-dom": "^19.2.7",
         "react-responsive-carousel": "^3.2.23"
